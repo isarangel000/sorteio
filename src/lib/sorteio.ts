@@ -19,7 +19,7 @@ const CORES = [
   'Verde',
   'Marrom',
   'Vermelho',
-  'Rosa',
+  'Bege',
   'Laranja',
   'Preto',
   'Cinza',

@@ -21,7 +21,7 @@ const colorClasses: Record<string, string> = {
   Verde: 'bg-emerald-500',
   Marrom: 'bg-amber-800',
   Vermelho: 'bg-red-500',
-  Rosa: 'bg-pink-400',
+  Bege: 'bg-[#d9c4a3]',
   Laranja: 'bg-orange-500',
   Preto: 'bg-zinc-900',
   Cinza: 'bg-zinc-400',
